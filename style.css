@@ -3,3 +3,8 @@ body {
     background-color: #fff8f0;
     color: #333;
 }
+
+nav {
+    background-color: #d4a373;
+    padding: 10px;
+}
